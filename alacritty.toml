@@ -1,0 +1,72 @@
+# Matches ~/.config/waybar/style.css: same wallpaper palette and glass.
+# Alacritty reloads this file on save.
+
+[window]
+opacity = 0.9          # Hyprland blurs whatever is behind it
+padding = { x = 14, y = 12 }
+dynamic_padding = true
+
+[font]
+# Needs a Nerd Font for the powerlevel10k prompt
+normal = { family = "MesloLGS Nerd Font" }
+
+[colors]
+# Bold blue (folders in ls) uses the brighter pastel, see normal.blue
+draw_bold_text_with_bright_colors = true
+
+[colors.primary]
+background = "#16161f"
+foreground = "#dcd9ec"
+
+[colors.cursor]
+cursor = "#b9a5ec"
+text = "#14131c"
+
+[colors.vi_mode_cursor]
+cursor = "#7fb8c4"
+text = "#14131c"
+
+[colors.selection]
+background = "#3d3759"
+text = "CellForeground"
+
+[colors.search.matches]
+background = "#8fa3dc"
+foreground = "#14131c"
+
+[colors.search.focused_match]
+background = "#b9a5ec"
+foreground = "#14131c"
+
+[colors.footer_bar]
+background = "#242233"
+foreground = "#dcd9ec"
+
+[colors.hints.start]
+background = "#b9a5ec"
+foreground = "#14131c"
+
+[colors.hints.end]
+background = "#242233"
+foreground = "#b9a5ec"
+
+[colors.normal]
+black = "#1f1d2b"
+red = "#e88ba0"
+green = "#8ccf9a"
+yellow = "#e8cf86"
+# Deeper than the bar's blue on purpose: the prompt puts light text on it
+blue = "#5a69ae"
+magenta = "#b9a5ec"
+cyan = "#7fb8c4"
+white = "#c9c5dc"
+
+[colors.bright]
+black = "#7d7999"
+red = "#f5a8ba"
+green = "#a8e0b3"
+yellow = "#f3dfa6"
+blue = "#9fb1ea"
+magenta = "#cfc0f6"
+cyan = "#9dd2dc"
+white = "#f2f0fb"
